@@ -14,4 +14,3 @@ The update is installed. StroudBowl can now retrieve and save each lane’s YouT
 4. **Connect the channel.** [Launch StroudBowl](C:/Users/mo/source/repos/Muhanad03/obs-studio-StroudBowl/build_stroudbowl/StroudBowl-portable/Launch-StroudBowl.cmd). On **Lane 1**, click **YouTube → Connect YouTube**, choose the JSON file, and sign in with the bowling channel’s account.
 5. **Link each lane.** In [YouTube Studio](https://studio.youtube.com/), schedule one encoder broadcast per lane and assign each a distinct stream key. Back in StroudBowl, select **Lane 1’s broadcast → Use for this lane**. Repeat for lanes 2–5. The app saves the keys automatically. Linking leaves the streams stopped until you choose **Start**.
 
-I tested key retrieval and duplicate-lane protection with simulated YouTube responses. Your first channel sign-in and lane link are the remaining live check.
