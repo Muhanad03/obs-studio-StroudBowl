@@ -1747,8 +1747,10 @@ void OBSBasic::saveAll()
 		Auth::Save();
 		SaveProjectNow();
 
-		config_set_string(App()->GetUserConfig(), "BasicWindow", "DockState",
-				  saveState().toBase64().constData());
+		// The stream workspace hides editor docks while its page is active.
+		const QByteArray editorLayout = property("stroudBowlEditorLayout").toByteArray();
+		const QByteArray dockState = editorLayout.isEmpty() ? saveState() : editorLayout;
+		config_set_string(App()->GetUserConfig(), "BasicWindow", "DockState", dockState.toBase64().constData());
 
 #ifdef BROWSER_AVAILABLE
 		if (cef) {

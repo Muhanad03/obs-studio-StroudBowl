@@ -1,3 +1,10 @@
+StroudBowl OBS fork
+==================
+
+The Streams workspace opens with five bowling lanes. Add more streams as needed, each with its own scene, audio and YouTube RTMPS destination.
+
+Download the `Windows x64 installer <https://github.com/Muhanad03/obs-studio-StroudBowl/releases/latest>`_. See the `StroudBowl setup and build guide <docs/stroudbowl.md>`_.
+
 OBS Studio <https://obsproject.com>
 ===================================
 
